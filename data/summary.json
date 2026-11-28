@@ -1,22 +1,22 @@
 {
-  "updated": "2026-11-27T13:51:34Z",
+  "updated": "2026-11-28T16:52:10Z",
   "source": "strava",
-  "rides": 106,
-  "riding_days": 106,
-  "total_km": 10895.3,
-  "elev_m": 91475,
-  "moving_h": 718.2,
+  "rides": 107,
+  "riding_days": 107,
+  "total_km": 11010.6,
+  "elev_m": 92310,
+  "moving_h": 725.7,
   "last": {
-    "t": "2026-11-27T12:17:58Z",
-    "lat": 19.33038,
-    "lon": 103.36787
+    "t": "2026-11-28T12:51:32Z",
+    "lat": 18.85106,
+    "lon": 103.81103
   },
   "last_ride": {
     "name": "Morning Ride",
-    "start": "2026-11-27T02:09:26Z",
-    "km": 85.7
+    "start": "2026-11-28T03:00:36Z",
+    "km": 115.28
   },
-  "place": "Phiavat, Laos",
+  "place": "Thathom District, Laos",
   "records": {
     "furthest": {
       "date": "2026-07-19",

@@ -2461,5 +2461,25 @@
    "name": "Laos"
   },
   "crossings": []
+ },
+ "21153699605": {
+  "name": "Morning Ride",
+  "start": "2026-11-28T03:00:36Z",
+  "start_local": "2026-11-28T10:00:36Z",
+  "km": 115.28,
+  "elapsed_s": 35456,
+  "moving_s": 27116,
+  "elev_m": 835.0,
+  "elev_high": 1195.0,
+  "points": 354,
+  "c_start": {
+   "code": "LA",
+   "name": "Laos"
+  },
+  "c_end": {
+   "code": "LA",
+   "name": "Laos"
+  },
+  "crossings": []
  }
 }
