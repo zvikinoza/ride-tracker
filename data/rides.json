@@ -2501,5 +2501,153 @@
    "name": "Laos"
   },
   "crossings": []
+ },
+ "21335392631": {
+  "name": "Morning Ride",
+  "start": "2026-11-30T01:21:26Z",
+  "start_local": "2026-11-30T08:21:26Z",
+  "km": 92.16,
+  "elapsed_s": 28481,
+  "moving_s": 20932,
+  "elev_m": 218.0,
+  "elev_high": 188.0,
+  "points": 248,
+  "c_start": {
+   "code": "LA",
+   "name": "Laos"
+  },
+  "c_end": {
+   "code": "LA",
+   "name": "Laos"
+  },
+  "crossings": []
+ },
+ "21335398079": {
+  "name": "Morning Ride",
+  "start": "2026-12-02T01:09:19Z",
+  "start_local": "2026-12-02T08:09:19Z",
+  "km": 127.45,
+  "elapsed_s": 47866,
+  "moving_s": 23360,
+  "elev_m": 381.8,
+  "elev_high": 211.8,
+  "points": 339,
+  "c_start": {
+   "code": "LA",
+   "name": "Laos"
+  },
+  "c_end": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "crossings": [
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "t": "2026-12-02T03:36:37Z",
+    "lat": 17.88007,
+    "lon": 102.71515
+   }
+  ]
+ },
+ "21335401301": {
+  "name": "Morning Ride",
+  "start": "2026-12-03T01:36:58Z",
+  "start_local": "2026-12-03T08:36:58Z",
+  "km": 156.06,
+  "elapsed_s": 45040,
+  "moving_s": 31644,
+  "elev_m": 573.0,
+  "elev_high": 228.0,
+  "points": 406,
+  "c_start": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "c_end": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "crossings": []
+ },
+ "21335409612": {
+  "name": "Morning Ride",
+  "start": "2026-12-04T01:02:52Z",
+  "start_local": "2026-12-04T08:02:52Z",
+  "km": 154.43,
+  "elapsed_s": 43340,
+  "moving_s": 29350,
+  "elev_m": 279.0,
+  "elev_high": 215.2,
+  "points": 392,
+  "c_start": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "c_end": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "crossings": []
+ },
+ "21335410701": {
+  "name": "Morning Ride",
+  "start": "2026-12-05T02:05:08Z",
+  "start_local": "2026-12-05T09:05:08Z",
+  "km": 126.94,
+  "elapsed_s": 35284,
+  "moving_s": 26147,
+  "elev_m": 568.0,
+  "elev_high": 407.6,
+  "points": 324,
+  "c_start": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "c_end": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "crossings": []
+ },
+ "21335413769": {
+  "name": "Morning Ride",
+  "start": "2026-12-06T03:35:19Z",
+  "start_local": "2026-12-06T10:35:19Z",
+  "km": 125.87,
+  "elapsed_s": 31631,
+  "moving_s": 23669,
+  "elev_m": 122.0,
+  "elev_high": 43.2,
+  "points": 343,
+  "c_start": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "c_end": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "crossings": []
+ },
+ "21335419319": {
+  "name": "Lunch Ride",
+  "start": "2026-12-11T04:31:24Z",
+  "start_local": "2026-12-11T11:31:24Z",
+  "km": 145.72,
+  "elapsed_s": 41374,
+  "moving_s": 33753,
+  "elev_m": 203.0,
+  "elev_high": 56.4,
+  "points": 400,
+  "c_start": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "c_end": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "crossings": []
  }
 }

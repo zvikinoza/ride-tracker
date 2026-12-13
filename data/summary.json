@@ -1,22 +1,22 @@
 {
-  "updated": "2026-11-29T16:55:30Z",
+  "updated": "2026-12-13T23:45:20Z",
   "source": "strava",
-  "rides": 108,
-  "riding_days": 108,
-  "total_km": 11145.8,
-  "elev_m": 93159,
-  "moving_h": 734.3,
+  "rides": 115,
+  "riding_days": 115,
+  "total_km": 12074.4,
+  "elev_m": 95503,
+  "moving_h": 786.7,
   "last": {
-    "t": "2026-11-29T13:30:11Z",
-    "lat": 18.37304,
-    "lon": 103.19974
+    "t": "2026-12-11T16:00:58Z",
+    "lat": 13.11152,
+    "lon": 99.93258
   },
   "last_ride": {
-    "name": "Morning Ride",
-    "start": "2026-11-29T00:12:59Z",
-    "km": 135.16
+    "name": "Lunch Ride",
+    "start": "2026-12-11T04:31:24Z",
+    "km": 145.72
   },
-  "place": "Phonsavan, Laos",
+  "place": "Phetchaburi, Thailand",
   "records": {
     "furthest": {
       "date": "2026-07-19",
@@ -171,6 +171,14 @@
       "t": "2026-11-23T11:05:31Z",
       "lat": 20.72625,
       "lon": 104.49075
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "date": "2026-12-02",
+      "t": "2026-12-02T03:36:37Z",
+      "lat": 17.88007,
+      "lon": 102.71515
     }
   ]
 }
