@@ -2649,5 +2649,45 @@
    "name": "Thailand"
   },
   "crossings": []
+ },
+ "21385620432": {
+  "name": "Lunch Ride",
+  "start": "2026-12-13T04:16:59Z",
+  "start_local": "2026-12-13T11:16:59Z",
+  "km": 172.78,
+  "elapsed_s": 52419,
+  "moving_s": 40164,
+  "elev_m": 774.0,
+  "elev_high": 121.2,
+  "points": 469,
+  "c_start": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "c_end": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "crossings": []
+ },
+ "21385624248": {
+  "name": "Lunch Ride",
+  "start": "2026-12-14T05:10:11Z",
+  "start_local": "2026-12-14T12:10:11Z",
+  "km": 176.26,
+  "elapsed_s": 80398,
+  "moving_s": 42939,
+  "elev_m": 277.0,
+  "elev_high": 45.8,
+  "points": 497,
+  "c_start": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "c_end": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "crossings": []
  }
 }

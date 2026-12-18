@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-13T23:45:20Z",
+  "updated": "2026-12-18T12:40:00Z",
   "source": "strava",
-  "rides": 115,
-  "riding_days": 115,
-  "total_km": 12074.4,
-  "elev_m": 95503,
-  "moving_h": 786.7,
+  "rides": 117,
+  "riding_days": 117,
+  "total_km": 12423.4,
+  "elev_m": 96554,
+  "moving_h": 809.8,
   "last": {
-    "t": "2026-12-11T16:00:58Z",
-    "lat": 13.11152,
-    "lon": 99.93258
+    "t": "2026-12-15T03:30:09Z",
+    "lat": 7.00219,
+    "lon": 100.47044
   },
   "last_ride": {
     "name": "Lunch Ride",
-    "start": "2026-12-11T04:31:24Z",
-    "km": 145.72
+    "start": "2026-12-14T05:10:11Z",
+    "km": 176.26
   },
-  "place": "Phetchaburi, Thailand",
+  "place": "Hat Yai, Thailand",
   "records": {
     "furthest": {
       "date": "2026-07-19",
@@ -26,12 +26,12 @@
       "to": "2026-07-19T20:52:15Z"
     },
     "longest": {
-      "date": "2026-07-19",
-      "km": 186.9,
-      "name": "Morning Ride",
-      "from": "2026-07-19T03:22:52Z",
-      "to": "2026-07-19T20:52:15Z",
-      "moving_s": 41123
+      "date": "2026-12-14",
+      "km": 176.3,
+      "name": "Lunch Ride",
+      "from": "2026-12-14T05:10:11Z",
+      "to": "2026-12-15T03:30:09Z",
+      "moving_s": 42939
     },
     "climb": {
       "date": "2026-11-11",
