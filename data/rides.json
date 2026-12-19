@@ -2689,5 +2689,25 @@
    "name": "Thailand"
   },
   "crossings": []
+ },
+ "21399024963": {
+  "name": "Morning Ride",
+  "start": "2026-12-19T02:01:53Z",
+  "start_local": "2026-12-19T09:01:53Z",
+  "km": 111.21,
+  "elapsed_s": 42736,
+  "moving_s": 24571,
+  "elev_m": 221.0,
+  "elev_high": 81.0,
+  "points": 273,
+  "c_start": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "c_end": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "crossings": []
  }
 }

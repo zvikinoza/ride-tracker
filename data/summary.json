@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-18T12:40:00Z",
+  "updated": "2026-12-19T17:00:12Z",
   "source": "strava",
-  "rides": 117,
-  "riding_days": 117,
-  "total_km": 12423.4,
-  "elev_m": 96554,
-  "moving_h": 809.8,
+  "rides": 118,
+  "riding_days": 118,
+  "total_km": 12534.6,
+  "elev_m": 96775,
+  "moving_h": 816.6,
   "last": {
-    "t": "2026-12-15T03:30:09Z",
-    "lat": 7.00219,
-    "lon": 100.47044
+    "t": "2026-12-19T13:54:09Z",
+    "lat": 6.88191,
+    "lon": 101.25911
   },
   "last_ride": {
-    "name": "Lunch Ride",
-    "start": "2026-12-14T05:10:11Z",
-    "km": 176.26
+    "name": "Morning Ride",
+    "start": "2026-12-19T02:01:53Z",
+    "km": 111.21
   },
-  "place": "Hat Yai, Thailand",
+  "place": "Ban Yu Yo, Thailand",
   "records": {
     "furthest": {
       "date": "2026-07-19",
