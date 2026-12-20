@@ -241,6 +241,7 @@ def main():
     # Always list from the trip start (a few cheap calls): rides uploaded late or back-dated are picked up too.
     after = int(datetime.fromisoformat(cfg["start_date"]).replace(tzinfo=timezone.utc).timestamp()) - 86400
     page, new = 1, 0
+    newest_seen = None  # newest activity Strava returned, of any type: logged so a quiet sync is easy to diagnose
     changed, garmin_windows = merge_garmin(rides, points)
     rebuilt = changed > 0
     while not local:
@@ -248,6 +249,8 @@ def main():
         if not batch:
             break
         for act in batch:
+            if not newest_seen or act["start_date"] > newest_seen["start_date"]:
+                newest_seen = act
             aid = str(act["id"])
             if act.get("type") not in RIDE_TYPES:
                 continue
@@ -273,6 +276,8 @@ def main():
     changed += countries.annotate(rides, pts)  # only rides not looked up yet (two lookups per new ride)
 
     if new == 0 and changed == 0 and old.get("records") and old.get("countries") and TRACK.exists():
+        if newest_seen:
+            log(f"newest activity on Strava: {newest_seen['start_date']} {newest_seen.get('type')} {round(newest_seen.get('distance', 0) / 1000, 1)} km")
         log(f"{len(rides)} rides, nothing new")  # leave the files untouched so the workflow makes no empty commits
         return 0
 
