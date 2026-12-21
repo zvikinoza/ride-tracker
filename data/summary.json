@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-19T17:00:12Z",
+  "updated": "2026-12-21T15:10:03Z",
   "source": "strava",
-  "rides": 118,
-  "riding_days": 118,
-  "total_km": 12534.6,
-  "elev_m": 96775,
-  "moving_h": 816.6,
+  "rides": 119,
+  "riding_days": 119,
+  "total_km": 12670.3,
+  "elev_m": 96932,
+  "moving_h": 825.4,
   "last": {
-    "t": "2026-12-19T13:54:09Z",
-    "lat": 6.88191,
-    "lon": 101.25911
+    "t": "2026-12-20T16:34:45Z",
+    "lat": 6.24931,
+    "lon": 102.03691
   },
   "last_ride": {
     "name": "Morning Ride",
-    "start": "2026-12-19T02:01:53Z",
-    "km": 111.21
+    "start": "2026-12-20T03:02:12Z",
+    "km": 135.62
   },
-  "place": "Ban Yu Yo, Thailand",
+  "place": "Tak Bai District, Thailand",
   "records": {
     "furthest": {
       "date": "2026-07-19",
