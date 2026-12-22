@@ -2729,5 +2729,53 @@
    "name": "Thailand"
   },
   "crossings": []
+ },
+ "21432129019": {
+  "name": "Lunch Ride",
+  "start": "2026-12-21T05:18:24Z",
+  "start_local": "2026-12-21T12:18:24Z",
+  "km": 100.48,
+  "elapsed_s": 36153,
+  "moving_s": 23847,
+  "elev_m": 305.0,
+  "elev_high": 31.2,
+  "points": 285,
+  "c_start": {
+   "code": "TH",
+   "name": "Thailand"
+  },
+  "c_end": {
+   "code": "MY",
+   "name": "Malaysia"
+  },
+  "crossings": [
+   {
+    "code": "MY",
+    "name": "Malaysia",
+    "t": "2026-12-21T06:11:35Z",
+    "lat": 6.23298,
+    "lon": 102.08972
+   }
+  ]
+ },
+ "21433018848": {
+  "name": "Morning Ride",
+  "start": "2026-12-22T02:54:02Z",
+  "start_local": "2026-12-22T10:54:02Z",
+  "km": 114.04,
+  "elapsed_s": 36939,
+  "moving_s": 25858,
+  "elev_m": 228.0,
+  "elev_high": 30.0,
+  "points": 290,
+  "c_start": {
+   "code": "MY",
+   "name": "Malaysia"
+  },
+  "c_end": {
+   "code": "MY",
+   "name": "Malaysia"
+  },
+  "crossings": []
  }
 }

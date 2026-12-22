@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-21T15:10:03Z",
+  "updated": "2026-12-22T15:51:34Z",
   "source": "strava",
-  "rides": 119,
-  "riding_days": 119,
-  "total_km": 12670.3,
-  "elev_m": 96932,
-  "moving_h": 825.4,
+  "rides": 121,
+  "riding_days": 121,
+  "total_km": 12884.8,
+  "elev_m": 97465,
+  "moving_h": 839.2,
   "last": {
-    "t": "2026-12-20T16:34:45Z",
-    "lat": 6.24931,
-    "lon": 102.03691
+    "t": "2026-12-22T13:09:41Z",
+    "lat": 5.26557,
+    "lon": 103.17769
   },
   "last_ride": {
     "name": "Morning Ride",
-    "start": "2026-12-20T03:02:12Z",
-    "km": 135.62
+    "start": "2026-12-22T02:54:02Z",
+    "km": 114.04
   },
-  "place": "Tak Bai District, Thailand",
+  "place": "Kuala Terengganu, Malaysia",
   "records": {
     "furthest": {
       "date": "2026-07-19",
@@ -179,6 +179,14 @@
       "t": "2026-12-02T03:36:37Z",
       "lat": 17.88007,
       "lon": 102.71515
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia",
+      "date": "2026-12-21",
+      "t": "2026-12-21T06:11:35Z",
+      "lat": 6.23298,
+      "lon": 102.08972
     }
   ]
 }
