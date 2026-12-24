@@ -2777,5 +2777,25 @@
    "name": "Malaysia"
   },
   "crossings": []
+ },
+ "21454886911": {
+  "name": "Lunch Ride",
+  "start": "2026-12-23T03:44:06Z",
+  "start_local": "2026-12-23T11:44:06Z",
+  "km": 72.47,
+  "elapsed_s": 24084,
+  "moving_s": 15346,
+  "elev_m": 140.0,
+  "elev_high": 22.4,
+  "points": 194,
+  "c_start": {
+   "code": "MY",
+   "name": "Malaysia"
+  },
+  "c_end": {
+   "code": "MY",
+   "name": "Malaysia"
+  },
+  "crossings": []
  }
 }

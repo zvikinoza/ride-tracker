@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-22T15:51:34Z",
+  "updated": "2026-12-24T13:48:15Z",
   "source": "strava",
-  "rides": 121,
-  "riding_days": 121,
-  "total_km": 12884.8,
-  "elev_m": 97465,
-  "moving_h": 839.2,
+  "rides": 122,
+  "riding_days": 122,
+  "total_km": 12957.3,
+  "elev_m": 97605,
+  "moving_h": 843.5,
   "last": {
-    "t": "2026-12-22T13:09:41Z",
-    "lat": 5.26557,
-    "lon": 103.17769
+    "t": "2026-12-23T10:25:30Z",
+    "lat": 4.73846,
+    "lon": 103.42822
   },
   "last_ride": {
-    "name": "Morning Ride",
-    "start": "2026-12-22T02:54:02Z",
-    "km": 114.04
+    "name": "Lunch Ride",
+    "start": "2026-12-23T03:44:06Z",
+    "km": 72.47
   },
-  "place": "Kuala Terengganu, Malaysia",
+  "place": "Dungun, Malaysia",
   "records": {
     "furthest": {
       "date": "2026-07-19",
