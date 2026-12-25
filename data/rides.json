@@ -2797,5 +2797,25 @@
    "name": "Malaysia"
   },
   "crossings": []
+ },
+ "21459722815": {
+  "name": "Morning Ride",
+  "start": "2026-12-24T02:27:38Z",
+  "start_local": "2026-12-24T10:27:38Z",
+  "km": 119.42,
+  "elapsed_s": 39807,
+  "moving_s": 25748,
+  "elev_m": 217.0,
+  "elev_high": 27.4,
+  "points": 328,
+  "c_start": {
+   "code": "MY",
+   "name": "Malaysia"
+  },
+  "c_end": {
+   "code": "MY",
+   "name": "Malaysia"
+  },
+  "crossings": []
  }
 }
