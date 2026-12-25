@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-25T05:57:52Z",
+  "updated": "2026-12-25T13:41:36Z",
   "source": "strava",
-  "rides": 123,
-  "riding_days": 123,
-  "total_km": 13076.7,
-  "elev_m": 97822,
-  "moving_h": 850.6,
+  "rides": 124,
+  "riding_days": 124,
+  "total_km": 13220.3,
+  "elev_m": 98147,
+  "moving_h": 859.2,
   "last": {
-    "t": "2026-12-24T13:31:05Z",
-    "lat": 3.92016,
-    "lon": 103.36565
+    "t": "2026-12-25T13:17:09Z",
+    "lat": 2.81935,
+    "lon": 103.44482
   },
   "last_ride": {
     "name": "Morning Ride",
-    "start": "2026-12-24T02:27:38Z",
-    "km": 119.42
+    "start": "2026-12-25T01:32:09Z",
+    "km": 143.62
   },
-  "place": "Balok, Malaysia",
+  "place": "Rompin, Malaysia",
   "records": {
     "furthest": {
       "date": "2026-07-19",
