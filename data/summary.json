@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-25T13:41:36Z",
+  "updated": "2026-12-27T05:40:15Z",
   "source": "strava",
-  "rides": 124,
-  "riding_days": 124,
-  "total_km": 13220.3,
-  "elev_m": 98147,
-  "moving_h": 859.2,
+  "rides": 125,
+  "riding_days": 125,
+  "total_km": 13379.1,
+  "elev_m": 98531,
+  "moving_h": 869.8,
   "last": {
-    "t": "2026-12-25T13:17:09Z",
-    "lat": 2.81935,
-    "lon": 103.44482
+    "t": "2026-12-26T16:13:12Z",
+    "lat": 1.72675,
+    "lon": 103.90043
   },
   "last_ride": {
     "name": "Morning Ride",
-    "start": "2026-12-25T01:32:09Z",
-    "km": 143.62
+    "start": "2026-12-26T01:41:22Z",
+    "km": 158.84
   },
-  "place": "Rompin, Malaysia",
+  "place": "Kota Tinggi, Malaysia",
   "records": {
     "furthest": {
       "date": "2026-07-19",
