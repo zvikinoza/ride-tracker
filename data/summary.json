@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-27T05:40:15Z",
+  "updated": "2026-12-27T13:10:48Z",
   "source": "strava",
-  "rides": 125,
-  "riding_days": 125,
-  "total_km": 13379.1,
-  "elev_m": 98531,
-  "moving_h": 869.8,
+  "rides": 126,
+  "riding_days": 126,
+  "total_km": 13446.5,
+  "elev_m": 98934,
+  "moving_h": 873.8,
   "last": {
-    "t": "2026-12-26T16:13:12Z",
-    "lat": 1.72675,
-    "lon": 103.90043
+    "t": "2026-12-27T10:25:37Z",
+    "lat": 1.30485,
+    "lon": 103.85275
   },
   "last_ride": {
-    "name": "Morning Ride",
-    "start": "2026-12-26T01:41:22Z",
-    "km": 158.84
+    "name": "Lunch Ride",
+    "start": "2026-12-27T04:30:19Z",
+    "km": 67.37
   },
-  "place": "Kota Tinggi, Malaysia",
+  "place": "Singapore, Singapore",
   "records": {
     "furthest": {
       "date": "2026-07-19",
@@ -187,6 +187,14 @@
       "t": "2026-12-21T06:11:35Z",
       "lat": 6.23298,
       "lon": 102.08972
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "date": "2026-12-27",
+      "t": "2026-12-27T08:15:02Z",
+      "lat": 1.45266,
+      "lon": 103.76929
     }
   ]
 }

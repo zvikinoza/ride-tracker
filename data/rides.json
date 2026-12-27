@@ -2857,5 +2857,33 @@
    "name": "Malaysia"
   },
   "crossings": []
+ },
+ "21482732021": {
+  "name": "Lunch Ride",
+  "start": "2026-12-27T04:30:19Z",
+  "start_local": "2026-12-27T12:30:19Z",
+  "km": 67.37,
+  "elapsed_s": 21318,
+  "moving_s": 14260,
+  "elev_m": 403.0,
+  "elev_high": 66.2,
+  "points": 194,
+  "c_start": {
+   "code": "MY",
+   "name": "Malaysia"
+  },
+  "c_end": {
+   "code": "SG",
+   "name": "Singapore"
+  },
+  "crossings": [
+   {
+    "code": "SG",
+    "name": "Singapore",
+    "t": "2026-12-27T08:15:02Z",
+    "lat": 1.45266,
+    "lon": 103.76929
+   }
+  ]
  }
 }
